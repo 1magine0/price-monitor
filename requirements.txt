@@ -1,0 +1,4 @@
+requests>=2.31         # перевірено на 2.34
+beautifulsoup4>=4.12
+python-dotenv>=1.0
+tzdata>=2024.1         # часові пояси для Windows (на macOS і Linux не завадить)

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Секрети: справжній токен тільки в .env, у git не потрапляє
+.env
+
+# База SQLite
+data/
+*.sqlite3
+
+# macOS
+.DS_Store
